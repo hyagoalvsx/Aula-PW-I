@@ -1,4 +1,20 @@
-h1{
+h1
+{
     color: red;
     background-color: black;
+    border-radius: 10px;
+}
+#nome
+{
+    background-color: wheat /*!important, manter a cor declarada*/;
+    color: black;
+    border-radius: 5px; /* bordas bonitinhas */
+    margin-bottom: 5px;
+}
+.senha
+{
+    background-color: beige;
+    color: red;
+    border-radius: 5px; /* bordas bonitinhas */
+    margin-left: 50px;
 }
